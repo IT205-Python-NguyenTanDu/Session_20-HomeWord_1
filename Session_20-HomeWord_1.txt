@@ -1,0 +1,4 @@
+1. Chương trình in ra dòng ZeroDivisionError: division by zero vì đối với tuyển thủ ShowMaker có Deaths là 0 nhưng do trong python không thể chia một số cho 0
+Khi xử lí đến Chowy do có kills là chữ "ba" thay vì là số 3 nên màn hình sẽ in ra lỗi ValueError: invalid literal for int() with base 10: 'ba' vì sử dụng sai kiểu dữ liệu
+Cách đặt tên biến ds, x, n, k, d, a là cách đặt tên biến kém chất lượng Không thể hiện ý nghĩa dữ liệu.Người đọc phải suy đoán - Khó bảo trì - Khó review code - Dễ gây nhầm lẫn.
+Việc tách công thức tính KDA ra thành một hàm riêng biệt (ví dụ: calculate_kda(kills, deaths, assists)) mang lại các lợi ích: tránh lặp lại code nhiều lần - dễ bảo trì - dễ kiểm thử - tăng khả năng tái sử dụng - giúp cho mã nguồn dễ đọc hơn.
